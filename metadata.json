@@ -1,0 +1,5 @@
+{
+  "name": "VocabVault",
+  "description": "An intelligent vocabulary journal that categorizes words into Active and Passive vocabulary with AI-generated context, reasons, and phrases.",
+  "requestFramePermissions": []
+}
